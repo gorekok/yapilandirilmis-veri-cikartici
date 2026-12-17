@@ -11,6 +11,18 @@ Serbest metin halindeki müşteri geri bildirimlerini ve CSV kayıtlarını anal
 - **Toplu İşleme (`src/batch.py`):** CSV verilerindeki seçili metin sütununu satır satır işler, ilerleme durumunu bildirir ve tek satır hatalarında tüm süreci durdurmadan kayıt tutar.
 - **Web Arayüzü (`app.py`):** Tekil metin analizi, toplu CSV analizi, kullanım rehberi ve oturum API anahtarı yönetimi sunar; sonuçları CSV ve JSON olarak indirilebilir hale getirir.
 
+## Arayüz Görselleri
+
+### Tekil Metin Analizi
+![Tekil Metin Analizi](screenshots/vericikarici1.png)
+
+### Toplu CSV Analizi
+![Toplu CSV Analizi](screenshots/vericikarici2.png)
+
+### API Anahtarı Yönetimi
+![API Key Sayfası](screenshots/vericikarici3.png)
+
+
 ## Klasör Yapısı
 
 ```text
